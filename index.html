@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <title>Frontend Mentor | Interactive rating component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<main class="page">
+  <!-- Rating state start -->
+<div class="rating-card">
+
+  <form class="rating-form">
+  <img src="images\icon-star.svg" class='star-icon' alt="Портрет Zarlykov Urmat" loading="lazy">
+  <h1 class="form-title">How did we do?</h1>
+
+  <p class="text">Please let us know how we did with your support request. All feedback is appreciated 
+  to help us improve our offering!</p>
+
+  <div class="rating-options">
+    
+    <fieldset class="query-group">
+      <legend class="sr-only">Rate our service</legend>
+      <input type="radio" id="1-star" name="rating" value="1">
+      <label for="1-star">1</label>
+
+      <input type="radio" id="2-star" name="rating" value="2">
+      <label for="2-star">2</label>
+
+      <input type="radio" id="3-star" name="rating" value="3">
+      <label for="3-star">3</label>
+
+      <input type="radio" id="4-star" name="rating" value="4">
+      <label for="4-star">4</label>
+
+      <input type="radio" id="5-star" name="rating" value="5">
+      <label for="5-star">5</label>
+
+    </fieldset>
+
+  </div>
+  
+  <button class="submit-btn" type="submit">S U B M I T</button>
+<div id="rating-error" class="error" aria-live="assertive">Please select a rating</div>
+
+
+</form>
+</div>
+  <!-- Rating state end -->
+
+  <!-- Thank you state start -->
+<div class="thank-you-card">
+
+  <img src="images\illustration-thank-you.svg" class='thank-you-icon' alt="Star icon" loading="lazy">
+  <p class="selected-rating">You selected <span id="rating-result"></span> out of 5</p>
+
+  <h2 class="thank-title">Thank you!</h2>
+
+  <p class="thank-you-text"> We appreciate you taking the time to give a rating. If you ever need more support, 
+  don’t hesitate to get in touch! </p>
+
+</div>
+  <!-- Thank you state end -->
+
+
+</main>
+<script src="index.js" defer></script>
+</body>
+</html>

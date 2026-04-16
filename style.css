@@ -1,0 +1,225 @@
+
+
+.sr-only {
+  position: absolute;
+  left: -9999px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1, h2, p {
+    margin: 0;
+}
+body {
+    margin: 0;
+}
+
+.star-icon {
+    background-color: #262e38;
+    width: 45px;
+    height: 45px;
+    padding: 15px;
+    border-radius: 50%;
+    transform: translateY(5px);
+    display: block;
+}
+
+
+
+.text {
+    color: hsl(217, 12%, 63%);
+    margin-bottom: 25px; 
+    font-family: 'Overpass', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.5; 
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: hsl(216, 12%, 8%);
+}
+
+.rating-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 360px; 
+    padding: 30px;
+    background: radial-gradient(98.96% 98.96% at 50% 0%, #232c33 0%, #181e27 100%);
+    border-radius: 30px;
+    
+}
+
+.form-title {
+    font-size: 25px;
+    padding-top: 40px;
+    margin-top: 0px; 
+    margin-bottom: 0px;
+    color: hsl(0, 100%, 100%);
+    font-family: 'Overpass', sans-serif;
+    font-weight: 600;
+}
+
+input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Overpass', sans-serif;
+    font-weight: 700;
+    background-color: #262e38;
+    width: 45px;
+    height: 45px;
+    max-width: 100%; 
+    flex-shrink: 0;
+    border-radius: 50%;
+    color: hsl(217, 12%, 63%);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+label:hover {
+  background-color: hsl(25, 97%, 53%);
+  border-color: #999;
+  color: hsl(216, 12%, 8%);
+}
+
+label:active {
+  background-color: hsl(25, 97%, 53%);
+  border-color: #999;
+  color: hsl(216, 12%, 8%);
+}
+
+input[type="radio"]:checked + label {
+    background-color: hsl(217, 12%, 63%); 
+    color: white;
+}
+
+
+input[type="radio"]:checked + label {
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(216, 12%, 8%);
+}
+.query-group {
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.rating-option {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.submit-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(25, 97%, 53%);
+    width: 100%;
+    height: 38px;
+    border: none;
+    border-radius: 18px;
+    font-family: 'Overpass', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0px;
+    transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(216, 12%, 8%);
+}
+
+
+
+.thank-you-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 340px;
+    padding: 24px;
+    background: radial-gradient(98.96% 98.96% at 50% 0%, #232c33 0%, #181e27 100%);
+    border-radius: 30px;
+}
+
+.thank-you-card {
+    display: none; 
+}а
+.thank-you-icon {
+    margin-top: 15px;
+    width: 140px;
+    height: auto;
+    
+    
+}
+
+.selected-rating {  
+    
+    color: hsl(25, 97%, 53%);
+    font-family: 'Overpass', sans-serif;
+    font-size: 12px;
+    background-color: #262e38;
+    margin-top: 10px;
+    padding-top: 5px;
+    padding-bottom: 4px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 18px;
+    
+}
+
+.thank-title {
+    margin-top: 10px;
+    color: hsl(0, 100%, 100%);
+    font-family: 'Overpass', sans-serif;
+    font-weight: 600;
+    font-size: 25px;
+    
+}
+
+.thank-you-text {
+    
+    color: hsl(217, 12%, 63%);
+    font-family: 'Overpass', sans-serif;
+    font-weight: 300;
+    font-size: 13px; 
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.error {
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    font-family: 'Overpass', sans-serif;
+    font-weight: 300;
+    margin-top: 15px;
+    color: #FF8181;
+    border: 1px dotted rgba(255, 129, 129, 0.4);
+    background-color: rgba(255, 129, 129, 0.05);
+    padding: 10px;
+    border-radius: 18px;
+    letter-spacing: 0.5px; /
+}
